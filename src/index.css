@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --bg-canvas: #09090f;
+    --bg-surface: #151521;
+    --bg-surface-hover: #1c1c2e;
+    --accent-purple: #7c3aed;
+    --accent-purple-bright: #8b3dff;
+    --accent-blue: #3b82f6;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: #f8fafc;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-canvas);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.mw-purple-btn {
+  background: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%);
+  box-shadow: 0 8px 24px -6px rgba(124, 58, 237, 0.55);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.mw-purple-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -6px rgba(139, 61, 255, 0.7);
+}
+
+.mw-card {
+  background-color: #131320;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, background-color 200ms ease;
+}
+
+.mw-card:hover {
+  background-color: #171728;
+  border-color: rgba(139, 61, 255, 0.42);
+  transform: translateY(-2px);
+}
+
+.hero-mask-right {
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 58%, rgba(0, 0, 0, 0.25) 84%, rgba(0, 0, 0, 0) 100%);
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 58%, rgba(0, 0, 0, 0.25) 84%, rgba(0, 0, 0, 0) 100%);
+}
+
+.promo-mask-right {
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 66%, rgba(0, 0, 0, 0) 100%);
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 66%, rgba(0, 0, 0, 0) 100%);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Music World",
+  "description": "Discover, preview, purchase, and securely download studio-quality digital music tracks, albums, and commercial licenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
